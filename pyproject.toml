@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-turtle-poo"
+version = "1.0.0"
+description = "Proyecto mini turtle orientado a objetos"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Miguel", email = "migueleaf28@.com" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mini_turtle_poo*"]
